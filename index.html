@@ -1,0 +1,58 @@
+<!doctype html><html lang="fr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex"><title>Avantoit</title><meta name="description" content="La maison en 3D, dans son vrai quartier, avant la première brique."><link rel="icon" href="icone.svg">
+<style>
+@font-face{font-family:B;src:url(police.woff2) format("woff2");font-weight:200 800;font-display:swap}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:#fff8f1;color:#2a1508;font:500 18px/1.5 B,system-ui,sans-serif}
+main{max-width:1080px;margin:0 auto;padding:0 20px 72px}h1{font-size:clamp(44px,12vw,84px);line-height:.98;letter-spacing:-.035em;margin:0 0 16px}h2{font-size:clamp(30px,7vw,44px);line-height:1.08;letter-spacing:-.025em;margin:72px 0 12px}h3{font-size:24px;line-height:1.2;letter-spacing:-.015em;margin:0 0 8px}p{margin:0 0 14px;max-width:60ch}.d{color:#6b4a34}
+.tete{position:relative;margin:0 -20px;padding:min(58vw,420px) 20px 36px;background:linear-gradient(#1f150e00 20%,#1f150ee6 72%,#1f150e),url(maison.jpg) top/100% auto no-repeat #1f150e;color:#fff9f2}.tete p{color:#f3e2d1;font-size:20px}
+.b{display:flex;align-items:center;justify-content:center;min-height:56px;padding:12px 22px;border:0;border-radius:14px;background:#a8430c;color:#fff;font:700 19px/1.2 B,system-ui,sans-serif;text-decoration:none;text-align:center;cursor:pointer}.b:hover{background:#8d370a}.b.c{background:#f6e3d2;color:#2a1508}.b.c:hover{background:#efd3bc}.tete .b{background:#ffb380;color:#2a1508}.tete .b.c{background:#4a3423;color:#fff9f2}a:focus-visible,button:focus-visible,input:focus-visible,textarea:focus-visible{outline:3px solid #2a1508;outline-offset:3px}
+.r{display:flex;flex-direction:column;gap:10px;margin-top:20px;max-width:420px}video{width:100%;display:block;border-radius:16px;background:#1f150e;aspect-ratio:16/9;margin-top:18px}
+ol{list-style:none;margin:32px 0 0;padding:0;display:grid;gap:52px}ol li{display:grid;gap:18px}ol img{width:min(100%,300px);height:auto;border-radius:22px;display:block}ol p{margin-bottom:10px}
+.g{display:grid;gap:30px;margin-top:22px}.g img{width:100%;height:auto;aspect-ratio:16/10;object-fit:cover;border-radius:16px;display:block;margin-bottom:12px}.g .b{min-height:50px;margin-top:10px}
+fieldset{border:0;margin:26px 0 0;padding:0}legend,label.t{font-weight:700;font-size:20px;padding:0;margin-bottom:10px;display:block}.o{display:flex;flex-wrap:wrap;gap:8px}.o label{position:relative}.o input{position:absolute;opacity:0;inset:0}.o span{display:block;padding:12px 18px;border-radius:12px;background:#f6e3d2;font-weight:650}.o input:checked+span{background:#a8430c;color:#fff}.o input:focus-visible+span{outline:3px solid #2a1508;outline-offset:3px}textarea{width:100%;min-height:96px;padding:12px 14px;border:2px solid #b58f74;border-radius:12px;background:#fff;color:inherit;font:inherit}label.t{margin-top:26px}#dit{min-height:1.5em;margin-top:12px}
+.pied{margin-top:72px;font-size:16px}
+@media(min-width:760px){.tete{margin:0 calc(50% - 50vw);padding:200px max(20px,calc(50vw - 520px)) 56px;background:linear-gradient(90deg,#1f150e 12%,#1f150ecc 45%,#1f150e22),url(maison.jpg) center/cover}.r{flex-direction:row;max-width:none;flex-wrap:wrap}ol{grid-template-columns:repeat(3,1fr);gap:56px 32px}ol li{align-content:start}.g{grid-template-columns:repeat(2,1fr)}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+</style></head><body><main>
+<header class="tete"><h1>Avantoit</h1><p>La maison en 3D, dans son vrai quartier, avant la première brique.</p><div class="r"><a class="b" href="duplex-obi/">Visiter la maison</a><a class="b c" href="#video">Vidéo</a><a class="b c" href="#maisons">Autres maisons</a></div></header>
+
+<h2 id="visite">La visite</h2>
+<ol>
+<li><img src="g-modele.jpg" width="624" height="1216" loading="lazy" alt="Villa Canopée dans l’onglet Construire"><div><h3>22 modèles</h3><p>Du petit budget à l’immeuble locatif. Couleurs, orientation et place sur le terrain au choix.</p></div></li>
+<li><img src="g-budget-maisons.jpg" width="624" height="1216" loading="lazy" alt="Trois maisons proposées selon le budget"><div><h3>Selon le budget</h3><p>Un montant, un nombre de chambres, jusqu’à trois maisons possibles.</p><a class="b c" href="duplex-obi/?voir=budget">Trouver une maison</a></div></li>
+<li><img src="g-dedans.jpg" width="624" height="1216" loading="lazy" alt="Une pièce vue de l’intérieur"><div><h3>L’intérieur</h3><p>Toutes les pièces, meublées, à hauteur des yeux.</p><a class="b c" href="duplex-obi/?voir=interieur">Entrer</a></div></li>
+<li><img src="g-ouverte.jpg" width="624" height="1216" loading="lazy" alt="La maison sans son toit"><div><h3>La maison ouverte</h3><p>Étage par étage, avec le passage de l’eau et de l’électricité. Schémas de principe.</p><a class="b c" href="duplex-obi/?voir=ouverte">Ouvrir la maison</a></div></li>
+<li><img src="g-budget.jpg" width="624" height="1216" loading="lazy" alt="Onglet Budget"><div><h3>Le prix</h3><p>Une fourchette, les étapes du chantier et l’épargne par mois. Estimation, hors devis.</p></div></li>
+<li><img src="g-eau.jpg" width="624" height="1216" loading="lazy" alt="Eau dans la rue, onglet Eau"><div><h3>L’eau dans la rue</h3><p>De 0 à 1,50 m d’eau, avec ou sans plancher relevé.</p><a class="b c" href="duplex-obi/?voir=eau">Voir</a></div></li>
+<li><img src="g-terrain.jpg" width="624" height="1216" loading="lazy" alt="Image satellite dans l’onglet Terrain"><div><h3>Le terrain</h3><p>Images satellites, relief, et les points à vérifier avant l’achat.</p><a class="b c" href="duplex-obi/?voir=fiche">Voir la fiche</a></div></li>
+<li><img src="g-explorer.jpg" width="624" height="1216" loading="lazy" alt="La maison vue depuis la rue"><div><h3>Le quartier</h3><p>À pied dans la rue, de nuit, ou tel qu’il était en 2016.</p></div></li>
+<li><img src="g-ciel.jpg" width="624" height="1216" loading="lazy" alt="Le ciel au-dessus de la maison"><div><h3>Le ciel de Lomé</h3><p>Soleil, lune et étoiles à leur vraie place, heure par heure.</p><a class="b c" href="duplex-obi/?voir=ciel">Voir le ciel</a></div></li>
+<li><img src="g-envoyer.jpg" width="624" height="1216" loading="lazy" alt="Le bouton Copier ma demande"><div><h3>La demande au vendeur</h3><p>La maison choisie et sa référence, dans un message WhatsApp.</p></div></li>
+<li><img src="g-suivi.jpg" width="624" height="1216" loading="lazy" alt="Page de suivi d’un chantier"><div><h3>Le chantier à distance</h3><p>Avancement, photos et argent versé. Chantier de démonstration.</p><a class="b c" href="suivi/">Voir le suivi</a></div></li>
+</ol>
+
+<h2 id="maisons">Quatre autres maisons</h2><div class="g"><article><img src="m-petit-budget.jpg" alt="Maison qui grandit" loading="lazy" width="720" height="450"><h3>Maison qui grandit</h3><p>Petit budget : 37 m², à agrandir plus tard.</p><a class="b c" href="petit-budget/">Visiter</a></article><article><img src="m-afrique-moderne.jpg" alt="Villa du Nil" loading="lazy" width="720" height="450"><h3>Villa du Nil</h3><p>Autour d’un bassin, entre Égypte antique et maison d’aujourd’hui.</p><a class="b c" href="afrique-moderne/">Visiter</a></article><article><img src="m-afrique-futur.jpg" alt="Villa Canopée" loading="lazy" width="720" height="450"><h3>Villa Canopée</h3><p>Très moderne, à l’ombre d’un grand toit.</p><a class="b c" href="afrique-futur/">Visiter</a></article><article><img src="m-projet-de.jpg" alt="Immeuble locatif" loading="lazy" width="720" height="450"><h3>Immeuble locatif</h3><p>Quatre niveaux à louer.</p><a class="b c" href="projet-de/">Visiter</a></article></div>
+
+<h2 id="video">La vidéo</h2><p class="d">4 min 27, 13 Mo</p><video controls playsinline preload="none" poster="video.jpg" src="video.mp4"></video>
+
+<h2>La maison sur le terrain</h2><p>Taille réelle, à travers l’appareil photo. Version d’essai, pour les téléphones Android compatibles, avec Chrome.</p><p class="d">Dans la visite : bouton « Voir sur mon terrain ». Placement approximatif, espace dégagé nécessaire.</p><div class="r"><a class="b" href="duplex-obi/?ar=1">Ouvrir l’essai</a></div>
+
+<h2 id="avis">Votre avis</h2>
+<form id="f"><label class="t" for="tel">Modèle du téléphone</label><textarea id="tel" name="Téléphone" style="min-height:54px" rows="1" placeholder="Samsung A14, iPhone 11…"></textarea>
+<fieldset><legend>Ouverture de la visite</legend><div class="o"><label><input type="radio" name="Ouverture" value="tout de suite"><span>Rapide</span></label><label><input type="radio" name="Ouverture" value="après une longue attente"><span>Longue</span></label><label><input type="radio" name="Ouverture" value="non"><span>Impossible</span></label></div></fieldset>
+<fieldset><legend>Image</legend><div class="o"><label><input type="radio" name="Image" value="fluide"><span>Fluide</span></label><label><input type="radio" name="Image" value="un peu lente"><span>Un peu lente</span></label><label><input type="radio" name="Image" value="trop lente"><span>Trop lente</span></label></div></fieldset>
+<fieldset><legend>Facile à comprendre ?</legend><div class="o"><label><input type="radio" name="Compris sans aide" value="oui"><span>Oui</span></label><label><input type="radio" name="Compris sans aide" value="pas tout"><span>En partie</span></label><label><input type="radio" name="Compris sans aide" value="non"><span>Non</span></label></div></fieldset>
+<label class="t" for="a1">Ce qui bloque</label><textarea id="a1" name="Bloqué"></textarea><label class="t" for="a2">Ce qui plaît</label><textarea id="a2" name="Plu"></textarea><label class="t" for="a3">Utile pour acheter un terrain ?</label><textarea id="a3" name="Utile pour acheter"></textarea>
+<div class="r"><button class="b">Envoyer par WhatsApp</button><button class="b c" type="button" id="copier">Copier</button></div><p id="dit" role="status"></p></form>
+
+<h2>Aide</h2><p>La 3D s’ouvre dans Chrome ou Safari, pas dans la fenêtre de WhatsApp.</p>
+<p class="pied d">Terrain de démonstration, pas à vendre. Prix, maisons et plans donnés à titre indicatif. Quartier : contributeurs OpenStreetMap (ODbL), Google Open Buildings, Microsoft, Copernicus Sentinel. Voix de la vidéo : corpus SIWIS (CC BY 4.0), lue par Piper.</p>
+</main><script>
+const f=document.querySelector('#f'),dit=document.querySelector('#dit'),K='parcelle3d-avis';
+const lire=()=>[...new FormData(f)].filter(([,v])=>v.trim());
+// les réponses restent dans ce téléphone, pour ne pas les perdre en allant voir la visite
+try{for(const[k,v]of JSON.parse(localStorage.getItem(K)||'[]')){const e=f.elements[k];e instanceof RadioNodeList?e.value=v:e.value=v}}catch{}
+f.oninput=()=>{try{localStorage.setItem(K,JSON.stringify(lire()))}catch{}};
+const texte=()=>{const L=lire();if(!L.length){dit.textContent='Aucune réponse à envoyer.';return}return 'Mon avis sur Avantoit\n\n'+L.map(([k,v])=>`${k} : ${v.trim()}`).join('\n')};
+f.onsubmit=e=>{e.preventDefault();const t=texte();if(t)location.href='https://wa.me/?text='+encodeURIComponent(t)};
+document.querySelector('#copier').onclick=async()=>{const t=texte();if(!t)return;try{await navigator.clipboard.writeText(t);dit.textContent='Réponses copiées.'}catch{prompt('Texte à copier :',t)}};
+</script></body></html>
